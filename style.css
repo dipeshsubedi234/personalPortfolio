@@ -524,7 +524,7 @@ textarea.form-control { min-height: 150px; resize: vertical; }
     .hero-grid { grid-template-columns: 1fr; }
     .hero-visual { order: -1; margin: 0 0 20px; }
     .portrait { width: min(66%, 300px); }
-    .hero { padding-top: 110px; }
+    .hero { padding-top: 140px; }
     .about-content, .contact-container { grid-template-columns: 1fr; }
     .service-big, .service-small { grid-column: span 6; }
     .service-big:nth-child(3) { grid-column: span 12; }
