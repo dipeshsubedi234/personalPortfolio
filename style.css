@@ -547,10 +547,10 @@ textarea.form-control { min-height: 150px; resize: vertical; }
 @media (max-width: 720px) {
     body { font-size: 1rem; }
     .logo-text { font-size: 1.02rem; }
-    .resume-viewer { width: min(100% - 24px, 1180px); padding-top: 16px; }
+    .resume-viewer { width: min(100% - 24px, 1180px); padding-top: 16px; padding-bottom: 0; }
     .resume-toolbar { align-items: stretch; flex-direction: column; }
     .resume-back, .resume-download { justify-content: center; text-align: center; }
-    .resume-frame { height: calc(100vh - 190px); min-height: 520px; }
+    .resume-frame { height: calc(100svh - 132px); min-height: 520px; }
     .service-big, .service-small, .service-big:nth-child(3) { grid-column: span 12; }
     .service-item { padding: 22px; }
 
